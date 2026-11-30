@@ -5,6 +5,7 @@ import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    {/* <App /> */}
+    <div className='flex w-full h-screen justify-center items-center'><p>Em breve um novo workshop para você!</p></div>
   </StrictMode>,
 )
